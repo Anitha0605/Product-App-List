@@ -1,11 +1,9 @@
 {
-  "name": "Product-app-list",
+  "name": "assignment-10",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage" : "https://Anitha0605.github.io/Product-app-list",
   "scripts": {
-    "deploy": "gh-pages -d dist",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
